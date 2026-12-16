@@ -1,0 +1,20 @@
+[project]
+name = "nginx-load-balancer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ismail-ashraf", email = "iismmail23@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+nginx-load-balancer = "nginx_load_balancer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
